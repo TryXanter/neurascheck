@@ -1,0 +1,2 @@
+# Optional confirmed cheat driver SHA-256 values only. UTF-8.
+# 64 hex digits, one space, label. No driver hashes bundled.

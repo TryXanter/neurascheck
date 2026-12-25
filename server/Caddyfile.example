@@ -1,0 +1,13 @@
+check.example.org {
+    @valid {
+        method POST
+        path /v1/redeem
+    }
+    handle @valid {
+        request_body {
+            max_size 97
+        }
+        reverse_proxy 127.0.0.1:8765
+    }
+    respond 404
+}

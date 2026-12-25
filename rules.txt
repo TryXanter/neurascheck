@@ -1,0 +1,528 @@
+﻿# kind | name | alternative spellings | Java package roots
+# C: clients / A: add-ons / S: mods for review / M: server-policy-dependent mods
+C|System DLC|systemdlcclient;System DLC Loader|
+C|Meteor Client|meteor;meteordevelopment;Meteor Client Fabric;Meteor Development Client|meteordevelopment/meteorclient
+C|Wurst|wurstclient;wurst7;Wurst Client 7|net/wurstclient
+C|Wurst Plus Three|wurstplus3;wurstplusthreeclient|me/travis/wurstplus
+C|Wurst Plus Two|wurstplus2|
+C|LiquidBounce|liquidbouncelegacy;liquidbouncenextgen;liquidbounceclient;LiquidBounce NextGen Client;LiquidBounce Legacy Client|net/ccbluex/liquidbounce
+C|LiquidBounce Plus|liquidbounceplusreborn|
+C|Aristois|aristoisclient|
+C|Impact Client||client/impact
+C|RusherHack|rusherhackclient|org/rusherhack
+C|Future Client||net/futureclient
+C|KAMI Blue|kamiblueclient|org/kamiblue
+C|KAMI Client||me/zeroeightsix/kami
+C|BleachHack|bleachhackclient|org/bleachhack
+C|Coffee Client||coffee/client
+C|MatHax|mathaxclient|mathax/client
+C|Boze|bozeclient|dev/boze
+C|Mio Client||
+C|Shoreline|shorelineclient|net/shoreline/client
+C|Konas|konasclient|me/darki/konas
+C|Phobos|phobosclient;Phobos Rebirth|me/earth/phobos
+C|3arthh4ck|earthhack|me/earth/earthhack
+C|SalHack|salhackclient|me/ionar/salhack
+C|Sigma Client|sigma5|
+C|ThunderHack|thunderhackrecode;thunderhackplus;thunderhackported;ThunderHack Reborn;ThunderHack Legacy|thunder/hack;com/mrzak34/thunderhack
+C|Nursultan|nursultanclient;nurikclient;Nursultan NextGen;Nursultan Recode|
+C|Zenith Client||
+C|Celestial Client||
+C|Expensive Client|expensive|
+C|Doomsday Client|doomsday|
+C|Delta Client||
+C|Akrien|akrienclient|
+C|DeadCode|deadcodeclient|
+C|Wexside|wexsideclient|
+C|EvaWare|evawareclient|
+C|CatLavan|catlavanclient|
+C|Vape|vapelite;vapev4;vapeclient;Vape V3;Vape V2;Vape Lite Client;Vape V4 Client|
+C|Slinky|slinkyclient|
+C|Virgins Client||
+C|Argon Client||
+C|Krypton Client||
+C|Donut Client||
+C|Glacier Client||
+C|Minced|mincedclient|
+C|Excellent Client||
+C|Rockstar Client||
+C|Rich Client||
+C|Wild Client||
+C|Haruka Client||
+C|Monoton Client||
+C|NewCode Client||
+C|Venus Client||
+C|Aegis Client||
+C|Night Client||
+C|NightWare|nightwareclient|
+C|ExosWare|exoswareclient|
+C|Calipso Client||
+C|Troxill|troxillclient|
+C|Furious Client||
+C|Arbuz Client||
+C|Cortex Legit|cortexclient|
+C|Drip Lite|dripclient;Drip Lite Client;Drip X Client|
+C|Prestige Client||
+C|Dream Client||
+C|Koid Client|koid|
+C|Breeze Client||
+C|Whiteout Client||
+C|Crypt Client||
+C|Raven B|ravenbplus;ravenb3;ravenb4;ravenbplusplus;ravenbs;Raven B+ Client;Raven B S Plus;Raven B4 Client|keystrokesmod/client
+C|Raven XD|ravenxdlite|
+C|Phantom Client||
+C|Augustus Client||
+C|Rise Client|riseclient6|
+C|Novoline|novolineclient;Novoline.lol;Novoline.wtf|novoline
+C|Inertia Client|inertia|
+C|CatLean|catleanclient|
+C|CProject|cprojectclient|
+C|Eternity Client||
+C|Melonity|melonityclient|
+C|Relake|relakeclient|
+C|Verist Client||
+C|ProjectWing|projectwingclient|
+C|Zamorozka|zamorozkaclient|
+C|Ares Client||dev/tigr/ares
+C|Bloomware|bloomwareclient|me/offeex/bloomware
+C|Hypnotic Client||dev/hypnotic
+C|Quantum Client||
+C|Bubby Client||
+C|Cornos|cornosclient|
+C|FaxHax|faxhaxclient|
+C|Numa Client||
+C|Abyss Client||
+C|Lambda Client||com/lambda/client
+C|Seppuku|seppukuclient|me/rigamortis/seppuku
+C|Fira Client||
+C|GameSense|gamesenseclient|com/gamesense
+C|Luchadora Client||
+C|Momentum Client||
+C|ForgeHax|forgehaxclient|dev/fiki/forgehax
+C|Rusher Client||
+C|SkidBounce|skidbounceclient|
+C|FDP Client|fdpclientreborn|
+C|LiquidBounce Plus Plus|lbplusplusclient|
+C|LiquidSense|liquidsenseclient|
+C|Moon Client||
+C|ZeroDay Client||
+C|Huzuni|huzuniclient|
+C|Wolfram Client||
+C|Jigsaw Client||
+C|Osiris Client||
+A|Meteor Rejects|rejectsaddon|anticope/rejects
+A|Trouser Streak|trouserstreakaddon|pwn/noobs/trouserstreak
+A|Meteor Plus|meteorplusaddon|
+A|BlackOut Addon|meteorblackout;blackoutmeteor|kassuk/addon/blackout
+A|Orion Addon|meteororion|
+A|Meteorist|meteoristaddon|
+A|Meteor Tweaks|meteortweaksaddon|
+A|Meteor Utils|meteorutilsaddon|
+A|Meteor Client Legacy||
+M|Baritone|baritoneapi;baritonestandalone;baritoneunoptimized;baritoneautobot;Baritone Standalone Fabric;Baritone API Fabric;Baritone Unoptimized Fabric;Baritone Standalone Forge;Baritone API Forge|baritone/behavior
+M|Freecam|freecammod;freecamera;FreeCamMC;Freecam by Zergatul;Spectator Freecam;Unfinite Freecam;Freecam Fair Play;Fair Freecam|net/xolt/freecam
+S|X-Ray|xraymod;advancedxray;xrayultimate;XRay CE;Xray OreVision|
+M|FullBright|fullbrightmod;fullbrighttoggle|
+M|SeedCracker|seedcrackerx|kaptainwutax/seedcracker;me/contaria/seedcrackerx
+M|OreFinder|orefindermod|
+S|KillAura||
+S|TriggerBot|triggerbotmod|
+S|AimAssist|aimassistmod|
+S|CrystalAura||
+S|AutoTotem|autototemmod;AutoTotemR|
+S|AutoCrystal||
+S|Reach Mod||
+S|Velocity Mod||
+S|Chest ESP||
+S|Player ESP||
+S|Wallhack||
+S|ESP Mod||
+M|Elytra Swap||
+S|MaceKill||
+S|FastCrystal||
+S|Anchor Macro||
+S|Marlow Crystal||
+S|CW Crystal||
+M|Walksy|walksycrystal|
+M|Francium|franciumclient|
+M|Hitboxes|hitboxmod;hitboxesmod|
+S|AutoClicker|minecraftautoclicker;autoclickermod|
+M|AutoFish|autofishing;autofishmod;Auto Fishing Mod|
+S|AutoAttack|autoattackmod|
+M|AutoArmor|autoarmour;AutoArmorMod|
+M|AutoMine|autominer|
+M|AutoTool|autotoolmod|
+M|AutoEat|autoeatmod|
+S|Entity ESP||
+S|Storage ESP||
+S|Block ESP||
+S|Item ESP||
+S|NoSlow|noslowdown|
+S|NoFall|nofallmod|
+S|Scaffold Mod||
+S|ElytraFly|elytraflight|
+M|AutoSprint|sprinttoggle;Auto Sprintmod|
+M|AutoWalk|autowalkmod|
+M|AutoReconnect|autoreconnectmod|
+M|Tweakeroo||fi/dy/masa/tweakeroo
+M|Litematica||fi/dy/masa/litematica
+M|Inventory Profiles Next|inventoryprofiles|
+M|Better PVP|betterpvpmod|
+S|Chest Stealer||
+M|Fast Place||
+M|Auto Elytra||
+M|Auto MLG||
+M|Auto Respawn||
+M|Auto Crystal Optimizer||
+M|Autobuild Mod||
+M|FastBreak||
+S|NoKnockback||
+S|Mace Swap||
+S|Pearl Macro||
+# UtilityMods Index and other client names
+C|Jex Client|Jex|
+C|Tensor Client||
+C|Atomic Client||
+C|Beach House Client||
+C|Bleach Epearl Edition||
+C|FrostBurn Client||
+C|GS Fabric||
+C|Lumen Client||
+C|MineClient||
+C|Toast Client||
+C|FencingF+2||
+C|Past Client||
+C|Postman Client||
+C|Entropy Client||
+C|IceTea Client||
+C|Yukio Client||
+C|Lithium Client||
+C|Grim Client||
+# Legacy Java clients. Ambiguous names require a client qualifier.
+C|Acrimony Client|Acrimony|
+C|Adapt Client||
+C|Adjust Client||
+C|Aether Client||
+C|Affinity Client||
+C|Aleph Client||
+C|Allure Client||
+C|AlphaAntiClient||
+C|Alpha Centauri Client||
+C|Amera Client||
+C|Aqua Client||
+C|Arcane Client||
+C|Artemis Client||
+C|Astolfo Client|Astolfo|
+C|Astomero|Astomero Client|
+C|Astro Client||
+C|AsyncWare|AsyncWare Client|
+C|Athena Client||
+C|Aurora Client||
+C|Autumn Client||
+C|AveReborn||
+C|Axolotl Client||
+C|Azura Client||
+C|AzureWare|AzureWare Client|
+C|BlueZenith|BlueZenith Client|
+C|Bope Client||
+C|Carbon Client||
+C|Catalyst Client||
+C|Centauri Client||
+C|CheatWare||
+C|Cherry Client||
+C|Cloverhook|Cloverhook Client|
+C|Corrosion Client||
+C|CottonCandy Client||
+C|Crispy Client||
+C|Crystalware Legacy||
+C|Crystalware Reloaded||
+C|Dawn Client||
+C|Deluge Client||
+C|Diablo Client||
+C|Dortware|Dortware Client|
+C|Eazy Client||
+C|Envy Client||
+C|Epsilon Client||
+C|Eris Client||
+C|ETB Reloaded||
+C|Eternal Client||
+C|Euphoria Client||
+C|Exhibition Client|Exhibition|
+C|Exire Client||
+C|FadeAway Client||
+C|Faurax Client|Faurax|
+C|Flux Client||
+C|FusionX Client||
+C|GameWare||
+C|Hanabi Client|Hanabi|
+C|Hawk Client||
+C|HelpSenSe||
+C|Horizon Client||
+C|Hydra Client||
+C|Icarus Client||
+C|Jello Client||
+C|Koksense||
+C|Lime Client||
+C|Lucid Client||
+C|Memeware|Memeware Client|
+C|Monsoon Client||
+C|MoonX Client||
+C|NeverHook|NeverHook Client|
+C|NightX Client||
+C|Noqware||
+C|Ohareware||
+C|OmegaM0d||
+C|Pandaware|Pandaware Client|
+C|Pandora Client||
+C|Pipware||
+C|Polaris Client||
+C|Pulsive Client|Pulsive|
+C|RektSky|RektSky Client|
+C|Remix Client||
+C|Sallos Client||
+C|Sensation Client||
+C|Serenity Client||
+C|Sleek Client||
+C|Stitch Client||
+C|Strife Client||
+C|Summer Reborn||
+C|Tenacity Client|Tenacity|
+C|ThunderWare|ThunderWare Client|
+C|Tifality||
+C|Uberware||
+C|Unfairsense||
+C|UwUWare||
+C|Vestige Client|Vestige|
+C|Void Client||
+C|Voided Client||
+C|Zephyr Client||
+C|Zyklus Client|Zyklus|
+C|Iridium Client||
+C|Juul Client||
+C|Rose Client||
+C|Explicit Client||
+C|Foodbyte|Foodbyte Client|
+C|Slapp Client||
+C|Itami Client|Itami|
+C|Myno Client||
+C|Yagami Client|Yagami|
+C|Skyfall Client||
+# AntiCope public addon metadata. Generic project names omitted.
+A|Lyra Addon||
+A|ServerSeeker||
+A|Gurken's Gadgetry||
+A|Banana Plus||
+A|Numby Hack||
+A|Bidoof Meteor||
+A|Vector Addon||
+A|Meteor Litematica Printer||
+A|Meteor Villager Roller||
+A|Meteor Crash Addon||
+A|IKEA Addon||
+A|MeteorAdditions||
+A|HIGTools||
+A|Perfect Auto Totem||
+A|bakery-addon||
+A|Reaper Plus||
+A|Ghast Farmer||
+A|Lemon Client||
+A|Auto Anvil Dupe||
+A|Venomhack||
+A|karasic-addon||
+A|Cmdlog Addon||
+A|Autocrystal Meteor Addon||
+A|Item Frame Dupe||
+A|Meteor Satellite Addon||
+A|WolfWare.rip||
+A|MeteorRandom||
+A|FumoUtils||
+A|Beehive Addon||
+A|Meteor PingBypass Add-On||
+A|Ceptea Addon||
+A|Orcrist||
+A|Meteor Packet Fly Addon||
+A|Unminable Miner||
+A|HAHAddon||
+A|Meteor Community Addon||
+A|BebrahackV6||
+A|BlockESP Radar||
+A|AutoDuper||
+A|Meteor Multi Language Script API||
+A|CapyAddon||
+A|Meteor Constantiam||
+A|FiveFiveFiveAddon||
+A|Meteor Norbit||
+A|AreanimikaHax||
+A|CornSeeker||
+A|FartenWare||
+A|CrystalCL Addon||
+A|Item Frame Duper||
+A|Meteor Custom HUD||
+A|Trident Dupe||
+A|Meteor-Extension||
+A|Skull Addon||
+A|Particle Effects for Meteor||
+A|Pulse Addon||
+A|Meteor Book Dupe Addon||
+A|zanoob addon||
+A|Grim Disabler||
+A|WiseTree||
+A|NF Addon||
+A|Meteor Clans||
+A|BetterAutoLog||
+A|CubedCraft Addon||
+A|Anvil Dupe Addon||
+A|Butler Addon||
+A|Moon Addon||
+A|2b2t new chunks||
+A|ZEON Addon||
+A|Meteor Boat Phase Addon||
+A|AutoplayAddon||
+A|Flying Pigs ESP||
+A|AntiP2W Tools||
+A|Gate Addon||
+A|PowHax||
+A|Crystal Reborn||
+A|New Chunks Addon||
+A|Sprium Addon||
+A|Meteor-Malfrador||
+A|Pixel Addon||
+A|FloatyAddon||
+A|Meteor UI Utils||
+A|Tokyo Client||
+A|ZeroAddon||
+A|Meteor Packet Logger||
+A|Better Starscript||
+A|Meteor Music||
+A|JalvaAddon||
+A|Meteor Translation Addon||
+A|Fire's Addons||
+A|Randar Minmap||
+A|Meteor MBD Addon||
+A|Gamster Hack||
+A|Meteor Extended||
+A|Item Frame Dupe Addon||
+A|Chaos Addon||
+A|NotWare||
+A|Meteor seed utils||
+A|BananaHack||
+A|NF Client||
+A|Auto Trader Addon||
+A|5C Trident Fly||
+A|VB Addon||
+A|Eclipse Addon||
+A|Paper Dupe||
+A|Meteor Client Slime Chunks||
+# Combat and movement labels for manual review
+S|TotemGrabber||
+S|Auto Totem Light||
+S|Auto Totem+||
+S|Totem Auto-Equip||
+S|Simple Auto Totem||
+S|Better Auto Totem||
+S|Auto Totem Optimized||
+S|Advanced AutoTotem||
+S|Purpir AutoTotem||
+S|Fast AutoTotem||
+S|Auto Totem By Kanax01||
+S|Instant Auto Totem||
+S|Auto Use Totem||
+S|Auto Crystal Switcher||
+S|MaceBot||
+S|TargetESP||
+S|SenseESP||
+S|Better Auto Clicker||
+S|Auto Clicker Ultra||
+S|Duch Auto Clicker||
+S|Simple AutoClicker||
+S|Auto Clicker G||
+S|Auto Aim||
+S|Silent Aim||
+S|Bow Aimbot||
+S|Anchor Aura||
+S|Auto Anchor||
+S|Auto Trap||
+S|Auto Web||
+S|Auto Obsidian||
+S|Auto Double Hand||
+S|Auto Hit Crystal||
+S|Hitbox Expander||
+S|Packet Fly||
+S|Boat Fly||
+S|Speed Hack||
+S|Anti Knockback||
+S|No Slow Mod||
+S|Trigger Bot Plus||
+S|Auto Shield Breaker||
+S|Auto Pearl||
+S|Auto Potion||
+S|Auto Soup||
+S|Auto Gap||
+S|Auto Sword||
+S|Auto Rod||
+S|Auto Block||
+S|Auto Weapon||
+S|NameTags ESP||
+S|Tracers Mod||
+S|Ore ESP||
+S|Spawner ESP||
+S|Base Finder Mod||
+S|Anti Bot Mod||
+S|Chest Aura||
+S|Bridge Assist||
+S|Safe Walk Mod||
+S|Inventory Move||
+S|Air Jump Mod||
+S|No Clip Mod||
+# Policy dependent: information only
+M|Aim Assistance||
+M|Auto Fishing Deluxe||
+M|Auto Fishing +||
+M|Simple Auto Fishing||
+M|Auto Fish Premium||
+M|Auto AFK Fishing||
+M|Auto Fisher Pro||
+M|Auto Fishing Vertex||
+M|Melur Auto Fish||
+M|AutoAFKFish||
+M|Elytra Swapper||
+M|Elytra Chestplate Swapper||
+M|Legit Elytra Swap||
+M|Elytra Totem Swapper||
+M|Elytra Swapper +||
+M|Elytra Chestplate Swap||
+M|Quantics Elytra Swap||
+M|JJElytraSwap||
+M|Inventory Sorter||
+M|Inventory Sorter Button||
+M|Smart Inventory Sorter||
+M|AutoInventorySorter||
+M|InventoryTweak||
+M|Litematica Printer||
+M|Litematica Printer Easyplace Extension||
+M|Litematica Printer Hana||
+M|Litematica Printer 4th||
+M|Litematica Printer Addon||
+M|Map Printer||
+M|Fast Block Placement||
+M|Fast Place+||
+M|Fast Container Placement||
+M|Smart Block Placement||
+M|Pro Placer||
+M|Auto Tool Switch||
+M|Auto Tools||
+M|Auto Tool Swap||
+M|Auto Tool Switcher||
+M|MT AutoTool||
+M|Auto Eater||
+M|Auto Food Eater||
+M|Easy Auto Eat||
+M|Beta Auto Eat||
+M|ZynAutoEat||
+M|Auto Sprint Plus||
+M|Simple Auto Sprint||
+M|Auto Sneak & Sprint||
+M|Auto Walk Forward||
+M|Auto Builder||
+M|ReplayMod||
+M|ReplayModNeoforge||
